@@ -1,0 +1,9 @@
+# build output
+/central
+/estafeta
+/gerador
+/tarifador
+*.o
+
+# runtime
+/central.lock
